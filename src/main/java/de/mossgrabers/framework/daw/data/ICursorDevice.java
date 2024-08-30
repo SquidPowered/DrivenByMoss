@@ -80,4 +80,8 @@ public interface ICursorDevice extends ISpecificDevice, ICursor
      * @return True if the selected slot chain is empty
      */
     boolean isSelectedSlotChainEmpty ();
+
+
+    InsertionPoint afterDeviceInsertionPoint();
+    InsertionPoint beforeDeviceInsertionPoint();
 }
